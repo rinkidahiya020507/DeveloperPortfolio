@@ -1,0 +1,68 @@
+===== ls -la ~ =====
+total 112
+drwxr-x--- 12 RINKI RINKI 4096 Dec  3 12:26 .
+drwxr-xr-x  3 root  root  4096 Oct 10 08:13 ..
+-rw-------  1 RINKI RINKI 9727 Dec  3 08:53 .bash_history
+-rw-r--r--  1 RINKI RINKI  220 Oct 10 08:13 .bash_logout
+-rw-r--r--  1 RINKI RINKI 3771 Oct 10 08:13 .bashrc
+drwxr-x---  4 RINKI RINKI 4096 Oct 10 08:16 .cache
+drwxr-x---  4 RINKI RINKI 4096 Oct 10 09:03 .config
+drwxr-xr-x  2 RINKI RINKI 4096 Oct 10 08:16 .landscape
+drwx------  3 RINKI RINKI 4096 Oct 23 17:12 .local
+-rw-r--r--  1 RINKI RINKI    0 Dec  3 07:25 .motd_shown
+-rw-r--r--  1 RINKI RINKI  807 Oct 10 08:13 .profile
+drwxr-xr-x  3 RINKI RINKI 4096 Oct 23 17:16 Algorithm_Flowchart_Lab
+drwxr-xr-x  3 RINKI RINKI 4096 Oct 23 17:22 Desktop
+drwxr-xr-x  8 RINKI RINKI 4096 Dec  3 12:26 DeveloperPortfolio
+drwxr-xr-x  2 RINKI RINKI 4096 Nov  6 17:57 Downloads
+drwxr-xr-x  5 RINKI RINKI 4096 Oct 23 16:47 Storage_Analysis
+-rw-r--r--  1 RINKI RINKI  212 Dec  3 07:31 buggy_script.sh
+-rw-------  1 RINKI RINKI    1 Dec  3 07:26 buggy_script.sh.save
+-rw-------  1 RINKI RINKI    1 Dec  3 07:27 buggy_script.sh.save.1
+-rw-r--r--  1 RINKI RINKI  269 Nov  6 18:27 chmod +x script6_sysreport.sh &&
+drwxr-xr-x  3 RINKI RINKI 4096 Oct 10 08:18 cse103_lab
+-rwxr-xr-x  1 RINKI RINKI  273 Dec  3 07:33 defensive_script.sh
+-rwxr-xr-x  1 RINKI RINKI  251 Dec  3 07:32 fixed_script.sh
+-rwxr-xr-x  1 RINKI RINKI  270 Nov  6 18:26 script6_sysreport.sh
+-rw-------  1 RINKI RINKI    3 Nov  6 18:25 script6_sysreport.sh.save
+-rw-r--r--  1 RINKI RINKI   13 Dec  3 07:34 students.txt
+-rw-r--r--  1 RINKI RINKI 2196 Nov  6 18:28 system_report.txt
+
+===== ps aux | head -10 =====
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.2  0.2  24588 15588 ?        Ss   12:25   0:00 /sbin/init
+root           2  0.0  0.0   3820  2524 hvc0     Sl+  12:25   0:00 /init
+root           3  0.0  0.0   3680  2224 hvc0     S+   12:25   0:00 init-watcher
+root           7  0.0  0.0   3820  2292 hvc0     Sl+  12:25   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          47  0.0  0.2  42476 19004 ?        S<s  12:25   0:00 /usr/lib/systemd/systemd-journald
+systemd+      64  0.0  0.1  22416 14408 ?        Ss   12:25   0:00 /usr/lib/systemd/systemd-resolved
+root          86  0.1  0.1  34880 12092 ?        Ss   12:25   0:00 /usr/lib/systemd/systemd-udevd
+root         113  0.0  0.0   2888  1948 ?        Ss   12:25   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+root         118  0.0  0.0   4472  3008 ?        Ss   12:25   0:00 /usr/sbin/cron -f -P
+
+===== df -h =====
+Filesystem      Size  Used Avail Use% Mounted on
+none            3.8G     0  3.8G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
+/dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
+none            3.8G  4.0K  3.8G   1% /mnt/wsl
+drivers         448G   99G  349G  23% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.6G  955G   1% /
+none            3.8G   32K  3.8G   1% /mnt/wslg
+none            3.8G     0  3.8G   0% /usr/lib/wsl/lib
+rootfs          3.8G  3.4M  3.8G   1% /init
+none            3.8G  556K  3.8G   1% /run
+none            3.8G     0  3.8G   0% /run/lock
+none            3.8G     0  3.8G   0% /run/shm
+none            3.8G  104K  3.8G   1% /mnt/wslg/versions.txt
+none            3.8G  104K  3.8G   1% /mnt/wslg/doc
+C:\             448G   99G  349G  23% /mnt/c
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           3.8G     0  3.8G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           760M   12K  760M   1% /run/user/1000
+
+===== free -h =====
+               total        used        free      shared  buff/cache   available
+Mem:           7.4Gi       560Mi       6.8Gi       4.2Mi       194Mi       6.9Gi
+Swap:          2.0Gi          0B       2.0Gi

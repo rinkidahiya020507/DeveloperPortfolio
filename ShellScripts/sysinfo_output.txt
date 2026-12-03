@@ -1,0 +1,22 @@
+======================================
+       SYSTEM INFORMATION REPORT
+======================================
+Name: Rinki
+Roll Number: 2601010162
+Date: Thu Dec  3 12:33:30 UTC 2026
+
+CPU INFORMATION
+CPU Model: AMD Ryzen 7 170 with Radeon Graphics
+CPU Cores: 16
+
+MEMORY INFORMATION
+Total Memory: 7.4Gi
+Used Memory: 563Mi
+
+TOP 3 PROCESSES BY CPU USAGE
+    PID COMMAND         %CPU
+      1 systemd          0.1
+     86 systemd-udevd    0.1
+    156 networkd-dispat  0.0
+
+Report generated successfully.
