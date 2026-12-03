@@ -34,3 +34,4 @@ else
     echo "$(date) - FAILED - $SOURCE" >> "$BACKUP_DIR/backup.log"
     exit 1
 fi
+# Q2 backup script completed
